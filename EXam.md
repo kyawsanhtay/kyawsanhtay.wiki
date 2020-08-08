@@ -1,4 +1,4 @@
-https://github.com/kyawsanhtay/kyawsanhtay.wiki.git[https://www.facebook.com/foreveryoon.foreveryoon](https://github.com/kyawsanhtay)
+![https://www.mediafire.com/view/k6ak2p4qm9aolms](https://www.mediafire.com/view/k6ak2p4qm9aolms)
 
 
 ငန္းဇြန္းနယ္ေအာင္စာရင္း
